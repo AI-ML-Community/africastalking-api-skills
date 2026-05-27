@@ -274,15 +274,6 @@ const result = await sms.send({
 
 // Fetch received messages
 const messages = await sms.fetchMessages({ lastReceivedId: 0 });
-
-// Send premium SMS
-const premium = await sms.sendPremium({
-  to: '+254712345678',
-  from: 'MYSENDERID',
-  message: 'Reply with your choice',
-  keyword: 'MYKEYWORD',
-  linkId: 'optionalLinkId',
-});
 ```
 
 **Python (requests)**:
